@@ -10,5 +10,8 @@ Welcome to the dotfiles wiki!
  - [ ] Sign out of FaceTime
  - [ ] Sign out of iCloud
  - [ ] Transfer files to new Mac
- - [ ] Restart in Recovery Mode: Restart and hold down Command (⌘) – R combination immediately. Hold the keys until the Apple logo appears.
+ - [ ] Rebook in Recovery Mode [1] 
  - [ ] Erase disk and reinstall Mac OS X
+
+
+[1] Restart and hold down Command (⌘) – R combination immediately. Hold til Apple logo appears.
